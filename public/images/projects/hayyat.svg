@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="HAYYAT">
+  <rect width="1200" height="750" fill="#14120f"/>
+  <polygon points="0,750 520,180 520,750" fill="#1c4a42"/>
+  <polygon points="520,180 1200,0 1200,750 520,750" fill="#2a261f"/>
+  <text x="560" y="400" fill="#f4efe6" font-size="72" font-family="ui-sans-serif,sans-serif" font-weight="700">HAYYAT</text>
+  <text x="560" y="450" fill="#c45c26" font-size="22" font-family="ui-sans-serif,sans-serif">Corporate · énergie</text>
+</svg>

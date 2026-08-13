@@ -2,13 +2,16 @@
 # Nouveau message reçu
 
 Nom : **{{ $messageContact->nom }}**  
-Email : **{{ $messageContact->email }}**
+E-mail : **{{ $messageContact->email }}**  
+@if($messageContact->telephone)
+Téléphone : **{{ $messageContact->telephone }}**  
+@endif
+@if($messageContact->entreprise)
+Entreprise : **{{ $messageContact->entreprise }}**  
+@endif
 
-## Message :
+## Message
 {{ $messageContact->message }}
 
-@component('mail::footer')
-HamilTech – Contact direct depuis le site
+HamilTech — formulaire de contact du site
 @endcomponent
-@endcomponent
-

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Gift Event">
+  <rect width="1200" height="750" fill="#f4efe6"/>
+  <circle cx="900" cy="220" r="180" fill="#c45c26"/>
+  <rect x="80" y="480" width="1040" height="8" fill="#14120f"/>
+  <text x="90" y="420" fill="#14120f" font-size="64" font-family="Georgia, serif">Gift Event</text>
+  <text x="90" y="560" fill="#6d6558" font-size="24" font-family="ui-sans-serif,sans-serif">Événementiel · décoration · protocole</text>
+</svg>

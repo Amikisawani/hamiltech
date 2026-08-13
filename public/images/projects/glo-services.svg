@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Glo-Services">
+  <rect width="1200" height="750" fill="#2a261f"/>
+  <rect x="0" y="500" width="1200" height="250" fill="#c45c26"/>
+  <text x="90" y="280" fill="#f4efe6" font-size="64" font-family="Georgia, serif">Glo-Services</text>
+  <text x="90" y="340" fill="#e8dfd0" font-size="24" font-family="ui-sans-serif,sans-serif">Cuisine · protocole · bar</text>
+</svg>

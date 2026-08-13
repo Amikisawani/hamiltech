@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Manolya Pharma">
+  <rect width="1200" height="750" fill="#1c4a42"/>
+  <rect x="0" y="0" width="1200" height="18" fill="#c45c26"/>
+  <rect x="90" y="160" width="280" height="430" fill="#f4efe6"/>
+  <rect x="400" y="160" width="710" height="120" fill="#14120f"/>
+  <rect x="400" y="310" width="340" height="280" fill="#2d6b60"/>
+  <rect x="770" y="310" width="340" height="280" fill="#14120f"/>
+  <text x="120" y="390" fill="#14120f" font-size="36" font-family="Georgia, serif">Manolya</text>
+  <text x="120" y="440" fill="#1c4a42" font-size="22" font-family="ui-sans-serif,sans-serif">Gestion d'officine</text>
+</svg>

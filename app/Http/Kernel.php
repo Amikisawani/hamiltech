@@ -53,6 +53,6 @@ class Kernel extends HttpKernel
         'verified' => \Illuminate\Auth\Middleware\EnsureEmailIsVerified::class,
 
         // Ton middleware custom
-        'admin' => \App\Http\Middleware\AdminOnly::class,
+        'admin' => \App\Http\Middleware\EnsureAdmin::class,
     ];
 }

@@ -1,16 +1,23 @@
 @component('mail::message')
-# Nouvelle commande reçue
+# Nouvelle demande de devis
 
-Vous avez reçu une nouvelle commande de **{{ $commande->nom }}** :
+**{{ $commande->nom }}** a envoyé une demande.
 
-- **Email** : {{ $commande->email }}
-- **Téléphone** : {{ $commande->telephone }}
-- **Service demandé** : {{ $commande->service }}
+- E-mail : {{ $commande->email }}
+- Téléphone : {{ $commande->telephone }}
+@if($commande->entreprise)
+- Entreprise : {{ $commande->entreprise }}
+@endif
+- Service : {{ $commande->service }}
+@if($commande->project_type)
+- Nature : {{ $commande->project_type }}
+@endif
+@if($commande->budget)
+- Budget : {{ $commande->budget }}
+@endif
 
-## Message :
-{{ $commande->message ?? 'Aucun message fourni.' }}
+## Message
+{{ $commande->message ?? 'Aucun détail supplémentaire.' }}
 
-@component('mail::footer')
-HamilTech – Tous droits réservés.
-@endcomponent
+HamilTech — demande de devis
 @endcomponent
