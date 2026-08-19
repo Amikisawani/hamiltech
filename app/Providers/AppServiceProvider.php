@@ -3,6 +3,7 @@
 namespace App\Providers;
 
 use App\Models\Commande;
+use App\Support\VercelRuntime;
 use App\View\Composers\AdminComposer;
 use App\View\Composers\SiteComposer;
 use Illuminate\Cache\RateLimiting\Limit;
@@ -18,11 +19,13 @@ class AppServiceProvider extends ServiceProvider
 {
     public function register(): void
     {
-        //
+        VercelRuntime::configure($this->app);
     }
 
     public function boot(): void
     {
+        VercelRuntime::ensureDatabase();
+
         Schema::defaultStringLength(191);
 
         if (config('app.env') === 'production') {
