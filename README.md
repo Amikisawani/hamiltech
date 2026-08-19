@@ -41,6 +41,12 @@ Dans un autre terminal : `php artisan serve`.
 - Ne jamais committer `.env`
 - Construire les assets : `npm run build`
 
+### Vercel
+
+Le site se déploie avec le runtime PHP communautaire (`vercel-php`). Après import du dépôt sur Vercel, l’URL de production est du type `https://hamiltech.vercel.app`.
+
+Sans `DATABASE_URL` (Postgres / Neon), SQLite vit dans `/tmp` : le contenu public est re-semé à chaque démarrage à froid. Pour un CMS persistant, brancher Neon depuis le Marketplace Vercel et définir `DATABASE_URL`.
+
 ## Contenu
 
 Les réalisations initiales (Manolya Pharma, Gift Event, HAYYAT, DocsAdmin, Glo-Services) sont importées depuis les dépôts GitHub publics, sans chiffres ni témoignages inventés.

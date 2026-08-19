@@ -1,0 +1,9 @@
+.git
+.cursor
+node_modules
+.phpunit.cache
+.phpunit.result.cache
+tests
+.env
+.env.backup
+.env.local
